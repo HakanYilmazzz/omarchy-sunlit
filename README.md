@@ -20,7 +20,6 @@ Sunlit works out how high the sun is and fades your external monitors to match: 
 If no monitor shows up, check that `ddcutil` is installed and finds it:
 
 ```bash
-omarchy pkg add ddcutil
 ddcutil detect
 ```
 
