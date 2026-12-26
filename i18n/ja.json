@@ -1,0 +1,18 @@
+{
+  "mode.auto": "太陽モード",
+  "mode.night": "夜モード",
+  "mode.day": "昼モード",
+  "mode.custom": "カスタムモード",
+  "button.auto": "太陽",
+  "button.night": "夜",
+  "button.day": "昼",
+  "sun.status": "太陽高度 %1° · 自動目標 %2%",
+  "sun.rise": "日の出 %1",
+  "sun.set": "日の入り %1",
+  "percent": "%1%",
+  "minimum": "最低の明るさ（太陽と夜）",
+  "location.unknown": "現在地が不明です。太陽に合わせるには、タイムゾーンまたは位置を設定してください。",
+  "monitors.searching": "モニターを検索中…",
+  "monitors.none": "調整できるモニターが見つかりません。モニター本体のメニューで DDC/CI が有効か確認してください。",
+  "monitors.ddcutil": "ddcutil がインストールされていません。Sunlit がモニターと通信するために必要です。"
+}

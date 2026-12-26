@@ -1,0 +1,18 @@
+{
+  "mode.auto": "Sun mode",
+  "mode.night": "Night mode",
+  "mode.day": "Day mode",
+  "mode.custom": "Custom mode",
+  "button.auto": "Sun",
+  "button.night": "Night",
+  "button.day": "Day",
+  "sun.status": "Sun at %1° · automatic target %2%",
+  "sun.rise": "Sunrise %1",
+  "sun.set": "Sunset %1",
+  "percent": "%1%",
+  "minimum": "Minimum brightness (Sun and Night)",
+  "location.unknown": "Your location is unknown. Set your time zone or a location to follow the sun.",
+  "monitors.searching": "Looking for monitors…",
+  "monitors.none": "No adjustable monitor found. Check that DDC/CI is on in the monitor's own menu.",
+  "monitors.ddcutil": "ddcutil is not installed. Sunlit needs it to talk to your monitors."
+}

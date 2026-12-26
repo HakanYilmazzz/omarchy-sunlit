@@ -1,0 +1,18 @@
+{
+  "mode.auto": "Sonnenmodus",
+  "mode.night": "Nachtmodus",
+  "mode.day": "Tagmodus",
+  "mode.custom": "Eigener Modus",
+  "button.auto": "Sonne",
+  "button.night": "Nacht",
+  "button.day": "Tag",
+  "sun.status": "Sonne bei %1° · automatisches Ziel %2 %",
+  "sun.rise": "Sonnenaufgang %1",
+  "sun.set": "Sonnenuntergang %1",
+  "percent": "%1 %",
+  "minimum": "Mindesthelligkeit (Sonne und Nacht)",
+  "location.unknown": "Dein Standort ist unbekannt. Stelle deine Zeitzone oder einen Standort ein, um der Sonne zu folgen.",
+  "monitors.searching": "Monitore werden gesucht…",
+  "monitors.none": "Kein regelbarer Monitor gefunden. Prüfe, ob DDC/CI im Menü des Monitors eingeschaltet ist.",
+  "monitors.ddcutil": "ddcutil ist nicht installiert. Sunlit braucht es, um deine Monitore zu steuern."
+}

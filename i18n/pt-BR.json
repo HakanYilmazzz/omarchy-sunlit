@@ -1,0 +1,18 @@
+{
+  "mode.auto": "Modo sol",
+  "mode.night": "Modo noite",
+  "mode.day": "Modo dia",
+  "mode.custom": "Modo personalizado",
+  "button.auto": "Sol",
+  "button.night": "Noite",
+  "button.day": "Dia",
+  "sun.status": "Sol a %1° · alvo automático %2%",
+  "sun.rise": "Nascer do sol %1",
+  "sun.set": "Pôr do sol %1",
+  "percent": "%1%",
+  "minimum": "Brilho mínimo (Sol e Noite)",
+  "location.unknown": "Sua localização é desconhecida. Defina seu fuso horário ou uma localização para acompanhar o sol.",
+  "monitors.searching": "Procurando monitores…",
+  "monitors.none": "Nenhum monitor ajustável encontrado. Verifique se o DDC/CI está ativado no menu do monitor.",
+  "monitors.ddcutil": "O ddcutil não está instalado. O Sunlit precisa dele para se comunicar com seus monitores."
+}

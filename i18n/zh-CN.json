@@ -1,0 +1,18 @@
+{
+  "mode.auto": "太阳模式",
+  "mode.night": "夜间模式",
+  "mode.day": "日间模式",
+  "mode.custom": "自定义模式",
+  "button.auto": "太阳",
+  "button.night": "夜间",
+  "button.day": "日间",
+  "sun.status": "太阳高度 %1° · 自动目标 %2%",
+  "sun.rise": "日出 %1",
+  "sun.set": "日落 %1",
+  "percent": "%1%",
+  "minimum": "最低亮度（太阳和夜间）",
+  "location.unknown": "位置未知。请设置时区或位置以跟随太阳。",
+  "monitors.searching": "正在查找显示器…",
+  "monitors.none": "未找到可调节的显示器。请检查显示器菜单中是否已开启 DDC/CI。",
+  "monitors.ddcutil": "未安装 ddcutil。Sunlit 需要它来与显示器通信。"
+}

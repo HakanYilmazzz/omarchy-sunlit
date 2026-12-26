@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.hakanyilmazzz.sunlit",
+  "name": "Sunlit",
+  "version": "1.0.0",
+  "author": "HakanYilmazzz",
+  "license": "MIT",
+  "description": "Monitor brightness that follows the sun, for every external display (DDC/CI)",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Sunlit",
+    "description": "Monitor brightness that follows the sun",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mode.auto": "Güneş modu",
+  "mode.night": "Gece modu",
+  "mode.day": "Gündüz modu",
+  "mode.custom": "Özel mod",
+  "button.auto": "Güneş",
+  "button.night": "Gece",
+  "button.day": "Gündüz",
+  "sun.status": "Güneş %1° yükseklikte · otomatik hedef %%2",
+  "sun.rise": "Gün doğumu %1",
+  "sun.set": "Gün batımı %1",
+  "percent": "%%1",
+  "minimum": "En düşük parlaklık (Güneş ve Gece)",
+  "location.unknown": "Konumun bilinmiyor. Güneşi takip etmek için saat dilimini veya konumunu ayarla.",
+  "monitors.searching": "Monitörler aranıyor…",
+  "monitors.none": "Ayarlanabilir monitör bulunamadı. Monitörün kendi menüsünde DDC/CI'ın açık olduğunu kontrol et.",
+  "monitors.ddcutil": "ddcutil kurulu değil. Sunlit'in monitörlerinle konuşması için gerekli."
+}
