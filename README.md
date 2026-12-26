@@ -68,7 +68,7 @@ omarchy-shell sunlit set DP-1 60    # one monitor, in percent
 omarchy-shell sunlit status         # the current state as JSON
 ```
 
-Settings are kept in `~/.config/sunlit/settings.json`.
+Settings are kept in `~/.config/sunlit/settings.json`. The folder and the file can be read only by you.
 
 ## Themes and languages
 

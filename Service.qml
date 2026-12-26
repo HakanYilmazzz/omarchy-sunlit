@@ -284,10 +284,30 @@ Item {
   Timer {
     id: save
     interval: 600
-    onTriggered: file.setText(JSON.stringify({
-      location: root.customLocation,
-      min_brightness: root.minBrightness, mode: root.mode, custom_values: root.customValues
-    }, null, 2) + "\n")
+    onTriggered: if (guard.running) restart(); else guard.running = true
+  }
+
+  // The settings can hold a location: they are written only once the directory
+  // and the file are closed to other users.
+  Process {
+    id: guard
+    command: ["bash", root.scriptPath("secure.sh"), root.settingsPath, "create"]
+    onExited: function(code) {
+      if (code !== 0) {
+        console.warn("sunlit: could not make the settings private, not saving them")
+        return
+      }
+      file.setText(JSON.stringify({
+        location: root.customLocation,
+        min_brightness: root.minBrightness, mode: root.mode, custom_values: root.customValues
+      }, null, 2) + "\n")
+    }
+  }
+
+  // Settings saved by an earlier version are tightened at startup.
+  Process {
+    command: ["bash", root.scriptPath("secure.sh"), root.settingsPath]
+    running: true
   }
 
   IpcHandler {
